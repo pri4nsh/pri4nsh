@@ -2,7 +2,7 @@
 
 ### 🔥 What I can do
 - **Design & Edit:** Snappy **User Interfaces** backed by research, paired with powerful **Video Editing** for marketing.
-- **Hardware & Systems:** Comfortable with **ESP32, Linux systems, PlatformIO**, and embedded microcontrollers.
+- **Hardware & Systems:** Comfortable with **ESP32, Linux systems, PlatformIO**, and other embedded microcontrollers.
 
 *You can find examples of my work down below.*
 
