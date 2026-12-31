@@ -1,4 +1,19 @@
-## Hi there 👋
+## Hey there 👋
+Looks like you stumbled across my profile...
+________________________________________________________________________________________________________________________
+
+### 🔥 What I can do... 
+I can make snappy **User Interfaces** with relevant **research** required along with **marketing** through powerful **Video Editing.**
+I am also comfortable with **ESP32, Linux systems, Platformio** and other related modules and microcontrollers.
+
+You can find examples of my work down below...
+
+### 🔭 What I am working on...
+I am currently working on a **ESP32** operated **AI Rover** that can make decisions on its own.
+
+### 💬 How to reach me...
+Mail me on `priansh2311@protonmail.com`.
+I am open for **collaborations and support.**
 
 <!--
 **pri4nsh/pri4nsh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +29,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
